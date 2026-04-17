@@ -938,7 +938,7 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    color: var(--text-muted);
+    color: var(--text-primary);
     font-size: 0.85rem;
 }
 
@@ -1003,8 +1003,10 @@ footer {
     from {
         transform: translateX(0);
     }
+
     to {
-        transform: translateX(calc(-50% - 30px)); /* Half of the content (duplicated) + half gap */
+        transform: translateX(calc(-50% - 30px));
+        /* Half of the content (duplicated) + half gap */
     }
 }
 
@@ -1101,8 +1103,8 @@ footer {
         justify-content: center;
     }
 
-    .nav-content > .btn-primary {
-        display: none; 
+    .nav-content>.btn-primary {
+        display: none;
     }
 
     .contact-form-glass {
