@@ -1,0 +1,118 @@
+Kamrul Islam
+Marketing Operations Specialist
+(+880) 1843356499
+ishahriaremon@gmail.com
+Vatara, Dhaka-1212, Bangladesh
+
+Results-oriented Marketing Operations Specialist with over 5 years of experience in streamlining
+marketing processes, optimizing workflows, & ensuring operational excellence in digital campaigns.
+Expertise in campaign management, conversion rate optimization, data analytics, & marketing automation
+to drive efficiency and enhance performance. Passionate about aligning marketing strategies with business
+objectives to deliver measurable results.
+
+TECHNOLOGIES AND LANGUAGES
+●​ Expertise:​
+​
+​
+●​ Familiar: ​
+​
+​
+●​ Tools:​ ​
+​
+​
+
+Marketing & Workflow Automation, Campaign & Budget Management, CRO, Data​
+Analysis & Reporting, Process Optimization, CRM Administration, Email Marketing
+Customer Journey Mapping, A/B Testing, Social Media Analytics, Content​
+Distribution, Project Management, Event Marketing
+Google Analytics, Meta Business Suite, HubSpot, Asana, Monday.com, Microsoft​
+Excel (Advanced), Slack
+
+PROFESSIONAL EXPERIENCE
+Dazzle Bangladesh ​
+Media Buyer​
+
+​
+
+​
+​
+
+Dhaka, Bangladesh
+Dec 2025 – Present
+
+●​ Managed a monthly portfolio of BDT 1 million while successfully delivering content to an audience
+of over 30 million people.
+●​ Led brand and content management initiatives, ensuring consistent messaging, strong brand
+identity, and impactful audience engagement across all platforms.
+
+Six Seasons Hotel ​
+Marketing Operations Specialist​
+
+​
+​
+
+Dhaka, Bangladesh
+Jul 2022 – Dec 2025
+
+●​ Developed 8 websites integrated with effective marketing strategies.
+●​ Achieved Google’s #1 ranking for a competitive keyword in an in-house project, driving a 30%
+growth in business revenue.
+●​ Delivered over 150,000 emails using a self-hosted email automation platform, improving
+engagement metrics.
+●​ Built and managed an omnichannel marketing infrastructure to ensure cohesive and consistent
+messaging across platforms.
+
+Codemen Solutions Inc ​
+Associate Software Engineer​
+
+​
+​
+
+Dhaka, Bangladesh
+Dec 2021 – Jul 2022
+
+●​ Worked on various in-house projects such as GroundFloor, Asset Inventory, Form Engine,
+Operational Stack, Tenant COI and SAIL.
+
+Pine Solutions Ltd ​
+Junior Frontend Developer​
+
+​
+​
+
+Dhaka, Bangladesh
+Jul 2021 – Dec 2021
+
+●​ Built Poshapets Web Application & Admin Panel Using React, AntD, Nextjs, Redux, React Query
+●​ Built Wholesale Club Order Panel using React, Redux, and Apex Chart..
+
+PROJECTS
+GoClean: Live - go-clean-react.web.app | Client - git.io/J3GlO | Server - git.io/J3GWw
+Technologies Used: React, Nodejs, Expressjs, MongoDB, Sass, Bootstrap, REST API, Firebase, Heroku
+●​ Service-oriented website with Stripe payment gateway.
+●​ Different dashboards for Admin & User. Users can check their previous orders & give feedback.
+●​ Admin Can Approve Order/ Create & Delete Services.
+
+CERTIFICATIONS
+●​ HTML, CSS, and Javascript for Web Developers, Johns Hopkins University​
+●​ Interactivity with JavaScript, University of Michigan​
+●​ Network Protocols and Architecture, Cisco​
+●​ Introduction to Social Media Marketing, Meta​
+●​ Foundation of Ethical Hacking, Udacity​
+●​ AWS Cloud Technical Essentials​
+
+2017
+2017
+2020
+2020
+2024
+2024
+
+EDUCATION
+●​ Higher Secondary Certificate (Science), Dhaka Bigyan College, Bangladesh​
+●​ BSC in Computer Science, Southeast University, Bangladesh ​
+
+2012
+2014
+
+
