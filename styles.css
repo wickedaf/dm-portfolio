@@ -92,45 +92,59 @@ body.cursor-out #cursor-ring {
     opacity: 0;
 }
 
-body::before {
-    content: "";
+/* ── Stitch-style Background ─────────────────── */
+#stitch-bg {
     position: fixed;
     inset: 0;
-    /* z-index: -1; */
+    z-index: -2;
+    background: #0a0510;
+    overflow: hidden;
+    pointer-events: none;
+}
 
-    background-image: radial-gradient(circle,
-            rgba(255, 255, 255, 0.08) 1px,
-            transparent 1px);
-    background-size: 32px 32px;
+/* Aurora gradient layer */
+#stitch-aurora {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse 120% 80% at 20% 120%, #6b21d8 0%, transparent 55%),
+        radial-gradient(ellipse 100% 70% at 80% 110%, #1e3a8a 0%, transparent 55%),
+        radial-gradient(ellipse 80%  60% at 50% 100%, #0e7490 0%, transparent 50%);
+    animation: aurora-shift 18s ease-in-out infinite alternate;
+    will-change: transform, opacity;
+}
 
-    -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 40%,
-            black 50%,
-            rgba(0, 0, 0, 0.6) 70%,
-            transparent 100%);
-    mask-image: radial-gradient(ellipse 80% 70% at 50% 40%,
-            black 50%,
-            rgba(0, 0, 0, 0.6) 70%,
-            transparent 100%);
+@keyframes aurora-shift {
+    0% {
+        transform: translateY(0%) scale(1);
+        filter: blur(60px) brightness(1);
+    }
+    33% {
+        transform: translateY(-4%) scale(1.06) rotate(-1.5deg);
+        filter: blur(55px) brightness(1.15);
+    }
+    66% {
+        transform: translateY(-7%) scale(1.1) rotate(1deg);
+        filter: blur(65px) brightness(0.95);
+    }
+    100% {
+        transform: translateY(-3%) scale(1.04) rotate(-0.5deg);
+        filter: blur(58px) brightness(1.08);
+    }
+}
 
-    animation: bg-drift 30s linear infinite;
-
+/* Dot overlay layer */
+#stitch-dots {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle, rgba(255,255,255,0.18) 1px, transparent 1px);
+    background-size: 22px 22px;
     pointer-events: none;
 }
 
 @keyframes rotate-border {
     to {
         --angle: 360deg;
-    }
-}
-
-/* 👇 ADD THIS RIGHT AFTER */
-@keyframes bg-drift {
-    from {
-        background-position: 0 0;
-    }
-
-    to {
-        background-position: 32px 32px;
     }
 }
 
@@ -152,19 +166,7 @@ h4 {
     text-align: center;
 }
 
-/* Reactive GLSL Canvas */
-canvas#c {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -2;
-    background: transparent;
-    pointer-events: none;
-    opacity: 0.9;
-    /* Show background image through the gradient */
-}
+
 
 /* Layout */
 .container {
