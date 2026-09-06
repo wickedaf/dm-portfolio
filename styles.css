@@ -86,6 +86,10 @@ body.cursor-hover #cursor-ring {
     background: rgba(255, 255, 255, 0.05);
 }
 
+body.cursor-button #cursor-ring {
+    opacity: 0;
+}
+
 /* Hide when mouse leaves window */
 body.cursor-out #cursor-dot,
 body.cursor-out #cursor-ring {
