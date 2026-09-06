@@ -63,6 +63,12 @@ document.addEventListener('DOMContentLoaded', () => {
             el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
             el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
         });
+
+        const buttons = document.querySelectorAll('button, .btn');
+        buttons.forEach(el => {
+            el.addEventListener('mouseenter', () => document.body.classList.add('cursor-button'));
+            el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-button'));
+        });
     }
 
     // Navbar Scroll Effect
