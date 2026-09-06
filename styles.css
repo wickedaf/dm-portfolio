@@ -33,6 +33,10 @@ body {
     /* default OS cursor is shown; ring+dot follow as overlay */
 }
 
+body.cursor-button #cursor-ring {
+    opacity: 0;
+}
+
 /* Lenis smooth scroll — keep html scroll-behavior as auto */
 html.lenis {
     height: auto;

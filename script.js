@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
         animateCursor();
 
         // Expand ring on hoverable elements
-        const hoverable = document.querySelectorAll('a, button, .project-card, .nav-toggle, .btn');
+        const hoverable = document.querySelectorAll('a, .project-card');
         hoverable.forEach(el => {
             el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
             el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Navbar Scroll Effect
     const navbar = document.querySelector('.navbar');
-    
+
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
             navbar.classList.add('scrolled');
@@ -84,7 +84,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (navToggle) {
         navToggle.addEventListener('click', () => {
             navLinksContainer.classList.toggle('active');
-            
+
             // Toggle icon between menu and x
             const icon = navToggle.querySelector('i');
             if (navLinksContainer.classList.contains('active')) {
@@ -108,7 +108,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Scroll Reveal Animation (Intersection Observer)
     const revealElements = document.querySelectorAll('.reveal');
-    
+
     const revealOptions = {
         threshold: 0.15,
         rootMargin: "0px 0px -50px 0px"
@@ -157,24 +157,24 @@ document.addEventListener('DOMContentLoaded', () => {
                     if (index < cards.length - 1) {
                         const nextCard = cards[index + 1];
                         const nextRect = nextCard.getBoundingClientRect();
-                        
+
                         // Target where the next card sticks
                         const nextTargetTop = 100 + ((index + 1) * 20);
-                        
+
                         // How far from stacking is the next card?
                         const maxDist = window.innerHeight * 0.6; // Start effect when it's 60% of viewport down
                         let distance = nextRect.top - nextTargetTop;
-                        
+
                         if (distance < 0) distance = 0;
                         if (distance > maxDist) distance = maxDist;
-                        
+
                         // Progress from 0 (far) to 1 (stacked)
                         let progress = 1 - (distance / maxDist);
-                        
+
                         // Shrink by up to 6% and darken by up to 40%
                         let scale = 1 - (progress * 0.06);
                         let opacity = 1 - (progress * 0.4);
-                        
+
                         card.style.transform = `scale(${scale})`;
                         card.style.opacity = opacity;
                         // Keep z-index in order just in case
