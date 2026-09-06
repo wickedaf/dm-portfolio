@@ -554,6 +554,10 @@ section {
     box-shadow: 0 -20px 40px rgba(0, 0, 0, 0.4);
 }
 
+.project-card::after {
+    background: rgba(10, 10, 12, 0.96);
+}
+
 .project-card:nth-child(1) {
     top: 100px;
 }
@@ -657,6 +661,54 @@ section {
 .dark-mockup {
     background: linear-gradient(145deg, #0a0a0c, #050505);
     border-color: #1a1a1c;
+}
+
+.mockup-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: auto;
+    border-radius: 11px;
+    opacity: 0.72;
+}
+
+.mockup-ui {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: 11px;
+    background: transparent;
+}
+
+.mockup-ui::before {
+    content: attr(data-project);
+    position: absolute;
+    left: 12%;
+    right: 12%;
+    bottom: 14%;
+    color: rgba(255, 255, 255, 0.42);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mockup-ui::after {
+    content: attr(data-preview);
+    position: absolute;
+    left: 12%;
+    top: 14%;
+    padding: 3px 7px;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.58);
+    font-size: 0.52rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
 }
 
 /* Glowing Section Hover Effect */

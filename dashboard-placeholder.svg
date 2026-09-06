@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+  <title>Dashboard placeholder</title>
+  <rect width="800" height="500" fill="#111214"/>
+  <rect width="150" height="500" fill="#191b20"/>
+  <rect x="24" y="28" width="72" height="12" rx="6" fill="#d8dce5" opacity=".8"/>
+  <rect x="24" y="86" width="96" height="10" rx="5" fill="#7e8491"/>
+  <rect x="24" y="116" width="80" height="10" rx="5" fill="#555b67"/>
+  <rect x="24" y="146" width="92" height="10" rx="5" fill="#555b67"/>
+  <rect x="24" y="176" width="68" height="10" rx="5" fill="#555b67"/>
+  <rect x="182" y="30" width="570" height="36" rx="8" fill="#191b20"/>
+  <circle cx="716" cy="48" r="9" fill="#737a89"/>
+  <rect x="182" y="96" width="170" height="104" rx="10" fill="#20242c"/>
+  <rect x="374" y="96" width="170" height="104" rx="10" fill="#20242c"/>
+  <rect x="566" y="96" width="186" height="104" rx="10" fill="#20242c"/>
+  <rect x="204" y="120" width="74" height="9" rx="4" fill="#7e8491"/>
+  <rect x="204" y="148" width="112" height="22" rx="5" fill="#e2e5eb" opacity=".8"/>
+  <rect x="396" y="120" width="74" height="9" rx="4" fill="#7e8491"/>
+  <rect x="396" y="148" width="94" height="22" rx="5" fill="#e2e5eb" opacity=".8"/>
+  <rect x="588" y="120" width="74" height="9" rx="4" fill="#7e8491"/>
+  <rect x="588" y="148" width="128" height="22" rx="5" fill="#e2e5eb" opacity=".8"/>
+  <rect x="182" y="230" width="570" height="214" rx="10" fill="#191b20"/>
+  <path d="M212 392 C270 345 300 380 350 320 S430 356 480 292 S550 350 600 276 S670 326 722 260" fill="none" stroke="#aeb5c2" stroke-width="5" opacity=".8"/>
+  <path d="M212 392 C270 345 300 380 350 320 S430 356 480 292 S550 350 600 276 S670 326 722 260 V414 H212Z" fill="#aeb5c2" opacity=".08"/>
+</svg>

@@ -179,7 +179,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
                         // Shrink by up to 6% and darken by up to 40%
                         let scale = 1 - (progress * 0.06);
-                        let opacity = 1 - (progress * 0.4);
+                        let opacity = 1 - (progress * 0.15);
 
                         card.style.transform = `scale(${scale})`;
                         card.style.opacity = opacity;

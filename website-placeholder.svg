@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+  <title>Website placeholder</title>
+  <rect width="800" height="500" fill="#111214"/>
+  <rect x="28" y="24" width="744" height="42" rx="8" fill="#191b20"/>
+  <rect x="52" y="40" width="82" height="10" rx="5" fill="#e0e3e9" opacity=".8"/>
+  <rect x="540" y="40" width="44" height="8" rx="4" fill="#737a89"/>
+  <rect x="604" y="40" width="44" height="8" rx="4" fill="#737a89"/>
+  <rect x="668" y="40" width="64" height="8" rx="4" fill="#737a89"/>
+  <rect x="28" y="92" width="744" height="188" rx="12" fill="#252a33"/>
+  <rect x="66" y="140" width="280" height="18" rx="9" fill="#e1e4ea" opacity=".85"/>
+  <rect x="66" y="178" width="230" height="10" rx="5" fill="#9299a6"/>
+  <rect x="66" y="198" width="180" height="10" rx="5" fill="#9299a6"/>
+  <rect x="66" y="226" width="104" height="24" rx="12" fill="#d8dce5" opacity=".8"/>
+  <circle cx="612" cy="186" r="62" fill="#737b8b" opacity=".45"/>
+  <rect x="28" y="308" width="230" height="136" rx="10" fill="#1b1e24"/>
+  <rect x="285" y="308" width="230" height="136" rx="10" fill="#1b1e24"/>
+  <rect x="542" y="308" width="230" height="136" rx="10" fill="#1b1e24"/>
+  <rect x="52" y="332" width="132" height="10" rx="5" fill="#d0d5df" opacity=".75"/>
+  <rect x="309" y="332" width="132" height="10" rx="5" fill="#d0d5df" opacity=".75"/>
+  <rect x="566" y="332" width="132" height="10" rx="5" fill="#d0d5df" opacity=".75"/>
+  <rect x="52" y="364" width="164" height="8" rx="4" fill="#656c79"/>
+  <rect x="309" y="364" width="164" height="8" rx="4" fill="#656c79"/>
+  <rect x="566" y="364" width="164" height="8" rx="4" fill="#656c79"/>
+</svg>
